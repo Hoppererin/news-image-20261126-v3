@@ -1,0 +1,12 @@
+out/
+node_modules/
+*.pyc
+__pycache__/
+small300.png
+entry2.png
+
+
+
+
+
+
