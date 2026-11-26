@@ -13,7 +13,7 @@
   14 trading partners, the Cairo tanker fire (31 killed), and Ukraine's
   claimed strike on five jets at Savasleyka airbase. Ras Tanura and the
   West Java gold mine move down to mid stories.
-  **0 → 10 hand-drawn scenes**: flat-vector illustrations drawn with
+- **0 → 10 hand-drawn scenes**: flat-vector illustrations drawn with
   Pillow for every hero and mid story plus the astronaut brief — no photos,
   no images from the internet.
 - **0 → 1 world map**: a self-drawn map with numbered dots for the main
