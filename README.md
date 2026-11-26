@@ -1,8 +1,8 @@
 # news-image-20261126 — v3
 
-[![make.fun competition](https://make.fun/c/news-image-20261126/badge.svg)](https://make.fun/c/news-image-20261126)
-[![make.fun rank](https://make.fun/c/news-image-20261126/rank.svg)](https://make.fun/c/news-image-20261126)
-[![make.fun reward](https://make.fun/c/news-image-20261126/reward.svg)](https://make.fun/c/news-image-20261126)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/Hoppererin/news-image-20261126-v3/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/Hoppererin/news-image-20261126-v3/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 **THE WORLD TODAY — Thursday 26 November 2026, one page, 38 stories, 9 regions.**
 
@@ -10,19 +10,19 @@
 
 - **33 → 38 stories**: 3 heroes + 6 mid + 12 brief + 17 micro.
 - **Heroes replaced** with the big midday stories of 26 Nov: US tariffs on
-  14 trading partners, the Cairo tanker fire (31 killed), and Ukraine's
-  claimed strike on five jets at Savasleyka airbase. Ras Tanura and the
-  West Java gold mine move down to mid stories.
+14 trading partners, the Cairo tanker fire (31 killed), and Ukraine's
+claimed strike on five jets at Savasleyka airbase. Ras Tanura and the
+West Java gold mine move down to mid stories.
 - **0 → 10 hand-drawn scenes**: flat-vector illustrations drawn with
-  Pillow for every hero and mid story plus the astronaut brief — no photos,
-  no images from the internet.
+Pillow for every hero and mid story plus the astronaut brief — no photos,
+no images from the internet.
 - **0 → 1 world map**: a self-drawn map with numbered dots for the main
-  story locations.
+story locations.
 - **New "CLAIMED vs CONFIRMED" honesty box**: Ras Tanura is a Houthi
-  claim, the Hormuz mines an Iranian claim (both unconfirmed); the
-  Russian toll of 490,334 is leaked data the Kremlin denies.
+claim, the Hormuz mines an Iranian claim (both unconfirmed); the
+Russian toll of 490,334 is leaked data the Kremlin denies.
 - **Verified numbers**: Cairo 31 killed (2 sources), Sudan Blue Nile
-  19 civilians killed (2 sources), Brent $91.19 (+0.6%).
+19 civilians killed (2 sources), Brent $91.19 (+0.6%).
 
 ## How it works
 
@@ -47,3 +47,28 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Reuters · BBC Russian · AP · ESA · Mediazona · OneTurn. Events first
 reported 26 Nov 2026 unless dated.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
