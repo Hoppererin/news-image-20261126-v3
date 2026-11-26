@@ -8,19 +8,19 @@
 
 ## What changed vs v2
 
-- **33 → 38 stories**: 3 heroes + 6 mid + 12 brief + 17 micro.
-- **Heroes replaced** with the big midday stories of 26 Nov: US tariffs on
-14 trading partners, the Cairo tanker fire (31 killed), and Ukraine's
+  - **33 → 38 stories**: 3 heroes + 6 mid + 12 brief + 17 micro.
+  - **Heroes replaced** with the big midday stories of 26 Nov: US tariffs on
+  14 trading partners, the Cairo tanker fire (31 killed), and Ukraine's
 claimed strike on five jets at Savasleyka airbase. Ras Tanura and the
-West Java gold mine move down to mid stories.
-- **0 → 10 hand-drawn scenes**: flat-vector illustrations drawn with
+  West Java gold mine move down to mid stories.
+  - **0 → 10 hand-drawn scenes**: flat-vector illustrations drawn with
 Pillow for every hero and mid story plus the astronaut brief — no photos,
-no images from the internet.
+  no images from the internet.
 - **0 → 1 world map**: a self-drawn map with numbered dots for the main
-story locations.
-- **New "CLAIMED vs CONFIRMED" honesty box**: Ras Tanura is a Houthi
+  story locations.
+  - **New "CLAIMED vs CONFIRMED" honesty box**: Ras Tanura is a Houthi
 claim, the Hormuz mines an Iranian claim (both unconfirmed); the
-Russian toll of 490,334 is leaked data the Kremlin denies.
+  Russian toll of 490,334 is leaked data the Kremlin denies.
 - **Verified numbers**: Cairo 31 killed (2 sources), Sudan Blue Nile
 19 civilians killed (2 sources), Brent $91.19 (+0.6%).
 
@@ -47,28 +47,3 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Reuters · BBC Russian · AP · ESA · Mediazona · OneTurn. Events first
 reported 26 Nov 2026 unless dated.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
